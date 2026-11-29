@@ -48,5 +48,5 @@ jobs:
           - latest
     uses: fsinfuhh/workflows/.github/workflows/build_image.yml@main
     with:
-      image_base_name: "testapp"
+      image_base_name: "sam21606/testapp"
       image_tag: ${{ matrix.tag }}
